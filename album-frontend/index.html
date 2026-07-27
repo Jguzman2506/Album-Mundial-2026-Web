@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Álbum Virtual - Mundial 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Álbum Mundial 2026</h1>
+        <nav>
+            <button id="btn-album" class="activo">Mi Álbum</button>
+            <button id="btn-sobres">Abrir Sobres</button>
+            <button id="btn-mercado">Mercado</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- VISTA: MI ALBUM -->
+        <section id="vista-album">
+            <!-- NUEVO BUSCADOR DEL ALBUM -->
+            <div class="contenedor-buscador-album">
+                <input type="text" id="buscador-album" class="buscador-input" placeholder="Buscar país o barajita (Ej: MEX o ARG-10)...">
+            </div>
+            
+            <div id="album-grid"></div>
+        </section>
+
+        <!-- VISTA: ABRIR SOBRES -->
+        <section id="vista-sobres" style="display: none; text-align: center;">
+            <button id="btn-abrir-sobre" class="btn-gigante">Cargando sobres...</button>
+            <div id="resultado-sobre"></div>
+        </section>
+
+        <!-- VISTA: MERCADO DE INTERCAMBIOS -->
+        <section id="vista-mercado" style="display: none;">
+            <h2 class="titulo-mercado">Mercado de Intercambios</h2>
+            
+            <div class="contenedor-mercado">
+                <!-- Columna Izquierda -->
+                <div class="columna-mercado">
+                    <h3 class="subtitulo-mercado">Mis Repetidas (Ofrecer)</h3>
+                    <div id="grid-repetidas" class="grid-repetidas-estilo"></div>
+                </div>
+
+                <!-- Columna Derecha con Buscador -->
+                <div class="columna-mercado">
+                    <h3 class="subtitulo-mercado" style="display: flex; justify-content: space-between; align-items: center;">
+                        Mercado Global
+                        <input type="text" id="buscador-mercado" class="buscador-input" placeholder="Buscar barajita...">
+                    </h3>
+                    <div id="grid-ofertas-globales" class="grid-ofertas-estilo"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

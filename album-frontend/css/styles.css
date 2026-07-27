@@ -1,0 +1,395 @@
+/* --- ESTILOS BASE Y FUENTE --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a 0%, #020617 100%);
+    background-attachment: fixed;
+    color: #f8fafc;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: rgba(30, 41, 59, 0.7);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #9f1239;
+}
+
+h1 {
+    color: #fda4af;
+    margin: 0 0 15px 0;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+/* --- NAVEGACION ESTILO ORIGINAL (Botones redondeados y brillo) --- */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav button {
+    background-color: transparent;
+    color: #cbd5e1;
+    border: 1px solid #475569;
+    padding: 10px 25px;
+    cursor: pointer;
+    border-radius: 25px; /* Estilo pastilla */
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+nav button:hover {
+    background-color: rgba(71, 85, 105, 0.5);
+}
+
+nav button.activo {
+    background: #9f1239; 
+    color: white;
+    border-color: #fda4af;
+    box-shadow: 0 0 15px rgba(253, 164, 175, 0.4); 
+}
+
+main {
+    padding: 30px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- ESTILOS DEL ÁLBUM Y BUSCADOR --- */
+.contenedor-buscador-album {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.titulo-grupo {
+    color: #fff;
+    border-bottom: 2px solid #be123c;
+    padding-bottom: 5px;
+    text-align: left;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+/* --- TITULO DE EQUIPO ORIGINAL --- */
+.titulo-equipo {
+    color: #e2e8f0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+    background: #0f172a;
+    padding: 12px 15px;
+    border-radius: 8px; 
+    border-left: 4px solid #3b82f6; /* Línea azul lateral */
+}
+
+/* --- BARAJITAS --- */
+.slot-carta {
+    padding: 5px;
+    text-align: center;
+    border-radius: 6px; 
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 3 / 4; /* Proporción de barajitas */
+}
+
+.slot-vacio {
+    background: transparent;
+    color: #475569;
+    border: 1.5px dashed #475569; /* Borde punteados */
+}
+
+.slot-lleno {
+    background: linear-gradient(135deg, #15803d 0%, #16a34a 100%);
+    color: #fff;
+    border: 1px solid #4ade80;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    z-index: 10;
+}
+
+.slot-lleno:hover {
+    transform: scale(1.05);
+}
+
+/* --- ESTILOS DE SOBRES --- */
+.btn-gigante {
+    background: #1d4ed8;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1rem;
+    padding: 15px 30px;
+    border: 2px solid #60a5fa;
+    border-radius: 8px; 
+    cursor: pointer;
+    font-weight: 800;
+    text-transform: uppercase;
+    transition: all 0.2s ease;
+}
+
+.btn-gigante:hover:not(:disabled) {
+    background: #2563eb;
+    transform: translateY(-2px);
+}
+
+.btn-gigante:disabled {
+    background: #334155;
+    border-color: #475569;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+/* --- MERCADO Y BUSCADORES --- */
+.titulo-mercado {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.contenedor-mercado {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.columna-mercado {
+    flex: 1;
+    min-width: 300px;
+    background: rgba(30, 41, 59, 0.6);
+    padding: 20px;
+    border-radius: 8px; 
+    border: 1px solid #334155;
+}
+
+.subtitulo-mercado {
+    color: #f1f5f9;
+    border-bottom: 1px solid #475569;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.grid-repetidas-estilo {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    gap: 10px;
+}
+
+.grid-ofertas-estilo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.buscador-input {
+    background-color: #0f172a;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    padding: 10px 15px;
+    border-radius: 25px; 
+    font-size: 0.9rem;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    width: 100%;
+    max-width: 350px;
+}
+
+.buscador-input:focus {
+    border-color: #fda4af;
+    box-shadow: 0 0 10px rgba(253, 164, 175, 0.2);
+}
+
+/* ========================================================
+ESTILOS DE LAS TARJETAS DE REPETIDAS EN LA SECCIÓN MERCADO
+=========================================================*/
+.tarjeta-repetida {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    padding: 12px 8px !important;
+    height: 110px !important;
+    background: linear-gradient(135deg, #1e1b4b 0%, #0f172a 100%) !important;
+    border: 2px solid #ef4444 !important;
+    box-shadow: 0 0 10px rgba(239, 68, 68, 0.4) !important;
+    border-radius: 8px !important;
+    transition: transform 0.2s ease !important;
+}
+
+.tarjeta-repetida:hover {
+    transform: scale(1.05) !important;
+}
+
+.contenedor-info-carta {
+    text-align: center;
+}
+
+.codigo-carta {
+    font-weight: 800;
+    font-size: 1.1rem;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.etiqueta-repetida {
+    font-size: 0.6rem;
+    color: #ef4444;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: block;
+    margin-top: 2px;
+}
+
+.btn-ofrecer {
+    background: #ef4444;
+    color: #ffffff;
+    border: none;
+    padding: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.75rem;
+    font-weight: 700;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 2px 5px rgba(239, 68, 68, 0.3);
+    transition: background 0.2s;
+}
+
+.btn-ofrecer:hover {
+    background: #dc2626;
+}
+
+/* =====================================
+ESTILOS CUANDO SE ABREN LOS SOBRES 
+======================================== */
+.contenedor-resultado-sobre {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* Tarjeta al abrir sobre: Carta NUEVA (Brillo Amarillo y Fondo Verde) */
+.tarjeta-sobre-nueva {
+    transform: scale(1.2) !important;
+    width: 75px !important;
+    flex-direction: column !important;
+    box-shadow: 0 0 15px #facc15 !important; 
+    border: 2px solid #facc15 !important;
+    background: linear-gradient(135deg, #15803d 0%, #16a34a 100%) !important;
+}
+
+/* Tarjeta al abrir sobre: Carta REPETIDA (Brillo Rojo y Fondo Rojo Oscuro) */
+.tarjeta-sobre-repetida {
+    transform: scale(1.2) !important;
+    width: 75px !important;
+    flex-direction: column !important;
+    box-shadow: 0 0 15px #ef4444 !important; 
+    border: 2px solid #ef4444 !important;
+    background: linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%) !important;
+}
+
+.codigo-carta-sobre {
+    font-weight: 800;
+}
+
+.etiqueta-estado-sobre {
+    font-size: 0.65rem;
+    margin-top: 5px;
+    font-weight: 800;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 2px 4px;
+    border-radius: 4px;
+}
+
+.etiqueta-nueva {
+    color: #facc15;
+}
+
+.etiqueta-repetida-sobre {
+    color: #ef4444;
+}
+
+/* Clases genéricas auxiliares de texto */
+.texto-cargando {
+    color: #ffffff;
+    font-size: 0.9rem;
+}
+
+.texto-vacio {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.texto-error {
+    color: #ef4444;
+    font-size: 0.9rem;
+}
+
+
+/* ===========================
+ESTILOS DEL MERCADO GLOBAL
+   =========================== */
+
+.texto-vacio-mercado {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.tarjeta-oferta-global {
+    background: rgba(15, 23, 42, 0.8);
+    padding: 10px 15px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #f8fafc;
+    border-left: 4px solid #3b82f6;
+    margin-bottom: 8px;
+}
+
+.info-oferta {
+    font-size: 0.9rem;
+}
+
+.oferta-grupo {
+    color: #fbbf24;
+    font-size: 0.8rem;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.oferta-etiqueta {
+    color: #94a3b8;
+}
+
+.oferta-carta-dan {
+    color: #f8fafc;
+}
+
+.oferta-carta-piden {
+    color: #38bdf8;
+}
+
+.btn-aceptar-oferta {
+    background: #15803d;
+    color: #fff;
+    border: 1px solid #4ade80;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 0.8rem;
+    transition: background 0.2s ease;
+}
+
+.btn-aceptar-oferta:hover {
+    background: #166534; /* Un verde un poco más oscuro al pasar el mouse */
+}
